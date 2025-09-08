@@ -12,7 +12,7 @@ It uses the *OpenWeatherMap API* to fetch real-time weather data and a 5-day for
 
 
 ## Live Demo
-  [View on GitHub Pages]([my_link](https://prashantkarn021.github.io/Weather_App/))  
+  [https://prashantkarn021.github.io/Weather_App/]  
   
 
 ## Technologies Used
